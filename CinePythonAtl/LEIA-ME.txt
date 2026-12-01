@@ -1,0 +1,28 @@
+CINEPYTHON - VERSÃO CONSOLIDADA ATÉ A AULA 07
+
+Execução: abra um terminal na pasta cinePython e execute:
+python3 main.py
+No Windows, se necessário, utilize: python main.py
+
+Mantenha main.py, funcoes.py e filmes.csv na mesma pasta.
+Também pode executar de fora: python3 caminho/para/cinePython/main.py
+
+Opções: 1 cadastrar; 2 listar; 3 remover pelo título; 4 atualizar pelo
+código; 5 ler e apresentar CSV; 0 sair.
+
+Os dados cadastrados pelo teclado ficam somente na memória e são perdidos
+quando o programa fecha. A opção 5 apenas lê e apresenta uma coleção
+separada: não combina dados nem grava alterações no CSV.
+
+Código e título são comparados ignorando maiúsculas/minúsculas.
+Os espaços das extremidades são retirados; os acentos são preservados.
+A atualização exige todos os campos e preserva o código identificador.
+Nenhum campo é alterado quando a validação falha.
+Título único é uma simplificação didática deste catálogo.
+
+Correções: importações; recuperação das opções 3 e 4; restauração das
+validações; duração positiva; comparação sem distinção de caixa;
+classificação Ls corrigida para L no CSV; tratamento de erros na leitura.
+A leitura também reutiliza as validações para recusar registros inválidos
+ou duplicados dentro do arquivo. Cabeçalho sem registros é aceito.
+Esta é uma revisão das aulas 01 a 07; busca e ordenação não foram ampliadas.
